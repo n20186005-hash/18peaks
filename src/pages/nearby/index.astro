@@ -3,16 +3,17 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 import PageHero from "../../components/PageHero.astro";
 import NearbyCard from "../../components/NearbyCard.astro";
 import places from "../../data/nearby.json";
-const groups = Array.from(new Set(places.map(({group}) => group)));
+const groups = Array.from(new Set(places.map(({ group }) => group)));
+const groupId = (group: string, index: number) => group === "香山海岸" ? "xiangshan" : `area-${index + 1}`;
 ---
 <BaseLayout title="十八尖山周邊景點：新竹公園、竹塹舊城與竹科"
   description="從十八尖山延伸遊覽高峰植物園、新竹公園、竹塹舊城和竹科。依區域選擇景點，查實景照片、步行建議與交通地圖。">
   <PageHero eyebrow="十八尖山周邊遊覽" title="下山後，繼續走讀新竹" lead="博愛街下山可往新竹公園和站前，寶山路下山可接高峰植物園。要走舊城，從新竹車站往東門城、護城河與城隍廟串遊。" icon="pin" />
   <nav class="container-site" aria-label="依區域找景點">
-    <ul class="prose-tc">{groups.map((group, index) => <li><a href={`#area-${index + 1}`}>{group}</a></li>)}</ul>
+    <ul class="prose-tc">{groups.map((group, index) => <li><a href={`#${groupId(group, index)}`}>{group}</a></li>)}</ul>
   </nav>
   {groups.map((group, index) => (
-    <section class:list={["section", index % 2 && "section-soft"]} id={`area-${index + 1}`}>
+    <section class:list={["section", index % 2 && "section-soft"]} id={groupId(group, index)}>
       <div class="container-site">
         <div class="section-head">
           <h2>{group}</h2>
