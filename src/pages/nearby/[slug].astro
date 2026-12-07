@@ -22,6 +22,7 @@ function distance(other: typeof place) {
   return (other.lat - place.lat) ** 2 + ((other.lon - place.lon) * 0.91) ** 2;
 }
 const fromMountain = {
+  "香山海岸": "從十八尖山先回新竹車站。依目的地選擇停靠香山站或三姓橋站的區間車；漁港段可另約接駁。",
   "山林與竹科": "從十八尖山寶山路端下山。前往高翠路的植物園可接步行，往竹科或青草湖則按地圖安排轉乘。",
   "新竹公園與站前": "從十八尖山博愛街端下山，沿市區道路往食品路、新竹公園與站前一帶。",
   "竹塹舊城": "從十八尖山往新竹車站方向下山，轉走東門街、中央路或中山路可銜接舊城各點。",
@@ -80,6 +81,7 @@ const schema = {
         <li>下一站可接<a href={`/nearby/${related[0].slug}/`}>{related[0].name}</a>，離開前先確認下一站的開放時間。</li>
       </ol>
       <p><a href={map.href}>在 Google 地圖查看{place.name}</a></p>
+      {place.group === "香山海岸" && <p><a href="/nearby/xiangshan-coast/">香山海岸半日遊：臺鐵班次、潮汐與日落查詢</a></p>}
       <h2>拍照機位</h2>
       <p>{place.photo}</p>
       <h2>遊覽須知</h2>

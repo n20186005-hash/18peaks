@@ -1,0 +1,50 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import PageHero from "../../components/PageHero.astro";
+import NearbyCard from "../../components/NearbyCard.astro";
+import places from "../../data/nearby.json";
+
+const coast = places.filter(({ group }) => group === "香山海岸");
+const timetable = "https://www.railway.gov.tw/tra-tip-web/tip/tip001/tip112/querybytime";
+const trail = "https://ssw.hccg.gov.tw/posts";
+const traffic = "https://ssw.hccg.gov.tw/traffic";
+const description = "從新竹搭區間車看香山木造車站，依賞蟹步道開放時段安排香山濕地，再到海山漁港觀海。附臺鐵、潮汐與日落查詢。";
+---
+<BaseLayout title="香山海岸半日遊｜火車、賞蟹步道潮汐與海山漁港夕陽" {description} image="/images/nearby/haishan-fishing-harbor.webp">
+  <PageHero eyebrow="十八尖山周邊遊覽" title="香山海岸半日遊" lead={description} icon="route" />
+  <section class="section">
+    <div class="container-site prose-tc">
+      <nav aria-label="頁面位置"><a href="/">十八尖山</a> › <a href="/nearby/">周邊遊覽</a> › 香山海岸半日遊</nav>
+      <h2>先看開放時段，再排火車</h2>
+      <ol>
+        <li>查 <a href={trail}>新竹市政府香山濕地公告</a>，找到出遊日期的預估開放時段。安排在開放時段內且泥灘逐漸露出的時段賞蟹，抵達後以入口公告為準。</li>
+        <li>用<a href={timetable}>臺鐵列車時刻查詢</a>查「新竹 → 香山」與「香山 → 三姓橋」，選擇停靠指定車站的區間車；也先把回新竹的車次存好。</li>
+        <li>用<a href="https://www.cwa.gov.tw/V8/C/K/astronomy_day.html">中央氣象署日出日沒查詢</a>選新竹市與出遊日期，預留日沒前約半小時在漁港取景。若賞蟹時段與日沒撞在一起，當天先選一個主目標。</li>
+      </ol>
+      <h2>三站怎麼走</h2>
+      <ol>
+        <li><a href="/nearby/xiangshan-station/">香山車站</a>。從新竹搭南下區間車，在香山看站房歇山頂與木廊。想先賞蟹，從新竹出發可直接在較早停靠的三姓橋下車，車站留到回程。</li>
+        <li><a href="/nearby/xiangshan-wetland/">香山濕地</a>。從香山搭北上區間車到三姓橋，再沿中華路五段走至320巷向西。<a href={traffic}>市府交通導引</a>有賞蟹步道地址、客運與轉乘資訊。</li>
+        <li><a href="/nearby/haishan-fishing-harbor/">海山漁港</a>。賞蟹後前往觀海平台，看蚵寮、潮溝與開闊海面。無自用車可預約計程車接駁，賞景前把回香山站或新竹站的車先約好。</li>
+      </ol>
+      <h2>退潮、滿潮和夕陽，各看什麼？</h2>
+      <dl>
+        <dt><strong>想賞蟹</strong></dt><dd>優先找賞蟹步道開放且潮水退去的時段，泥灘露出後更容易看見螃蟹與彈塗魚。<a href="https://www.cwa.gov.tw/V8/C/M/tide.html">中央氣象署潮汐預報</a>可用來比對滿潮、乾潮，步道能否進入以市府公告和現場為準。</dd>
+        <dt><strong>想拍潮溝與蚵寮</strong></dt><dd>白天潮退時，在海山漁港觀海平台看露出的潮溝與蚵寮。滿潮時可改拍水面和遠景。</dd>
+        <dt><strong>想拍日落</strong></dt><dd>清朗時從平台內側向西取景。西側雲厚或風勢增強，就改拍港景並提早回程。</dd>
+      </dl>
+      <h2>常見問題</h2>
+      <details><summary>只有半天，先去車站還是濕地？</summary><p>先看賞蟹步道開放時段。時段在上午或較短，就先由三姓橋去賞蟹，再回臺鐵線看香山站房。</p></details>
+      <details><summary>潮汐表顯示乾潮，就可以進賞蟹步道嗎？</summary><p>依市府開放公告及入口告示通行。遇到封閉，留在開放岸側，或提前前往海山漁港。</p></details>
+      <details><summary>三站之間都能搭火車嗎？</summary><p>臺鐵可串聯新竹、三姓橋與香山車站。三姓橋下車後還需步行到濕地；漁港段可預約計程車銜接。</p></details>
+      <details><summary>能不能同一趟賞蟹又看夕陽？</summary><p>選步道在下午開放且有露出泥灘的日期，再把漁港排到當日日沒前。如果時段重疊，依這趟最想看的景色選擇。</p></details>
+      <details><summary>看完夕陽怎麼回新竹？</summary><p>出發前約好從漁港接駁到香山站或新竹站，並用臺鐵時刻表確認當日列車。回程留出叫車、乘車和進站時間。</p></details>
+    </div>
+  </section>
+  <section class="section section-soft">
+    <div class="container-site">
+      <div class="section-head"><h2>三站景點指南</h2></div>
+      <div class="card-grid cols-3">{coast.map((place) => <NearbyCard place={place} />)}</div>
+    </div>
+  </section>
+</BaseLayout>
