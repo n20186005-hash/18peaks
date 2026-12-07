@@ -1,0 +1,15 @@
+---
+import places from "../data/nearby.json";
+interface Props { place: (typeof places)[number]; }
+const { place } = Astro.props;
+---
+<article class="info-card">
+  <a href={`/nearby/${place.slug}/`} aria-label={`閱讀${place.name}遊覽指南`}>
+    <img src={`/images/nearby/${place.slug}.webp`} width={place.width} height={place.height} alt={place.name} loading="lazy" decoding="async" />
+  </a>
+  <div class="info-card-body">
+    <div class="info-card-meta">{place.group}</div>
+    <h3><a href={`/nearby/${place.slug}/`}>{place.name}</a></h3>
+    <p>{place.lead}</p>
+  </div>
+</article>

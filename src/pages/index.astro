@@ -1,4 +1,6 @@
 ---
+import NearbyCard from "../components/NearbyCard.astro";
+import nearby from "../data/nearby.json";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import Icon from "../components/Icon.astro";
 import WeatherCard from "../components/WeatherCard.astro";
@@ -164,6 +166,18 @@ const spots = [
         <div class="icon-card"><Icon name="sun" size={28}/><h3>夏 · 清晨出發</h3><p>樹蔭多但依然悶熱，攜帶飲水並避開午後雷雨與高溫時段。</p></div>
         <div class="icon-card"><Icon name="leaf" size={28}/><h3>秋 · 健走與桂花</h3><p>天氣穩定、桂花飄香，是長距離健走與城市展望的好時節。</p></div>
         <div class="icon-card"><Icon name="compass" size={28}/><h3>冬 · 留意新竹風</h3><p>稜線體感溫度低，準備防風外套，並預留日落前的下山時間。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-soft" id="nearby">
+    <div class="container-site">
+      <div class="section-head">
+        <div><h2>周邊遊覽</h2><p class="section-lead">從寶山路接高峰植物園，從博愛街往新竹公園；再沿東門城與護城河走進竹塹舊城。</p></div>
+        <a class="text-link" href="/nearby/">查看全部周邊景點 <Icon name="arrow" size={16}/></a>
+      </div>
+      <div class="card-grid cols-3">
+        {nearby.filter(({ slug }) => ["gaofeng-botanical-garden", "hsinchu-park", "east-gate"].includes(slug)).map((place) => <NearbyCard place={place} />)}
       </div>
     </div>
   </section>
