@@ -3,7 +3,7 @@
     "slug": "gaofeng-botanical-garden",
     "name": "高峰植物園",
     "group": "山林與竹科",
-    "operator": "新竹市政府城市行銷處",
+    "operator": "新竹市政府",
     "fee": "免費",
     "lead": "1932 年設立的林業試驗場，如今保留林業培育留下的多樣樹種與泥徑。",
     "route": "從高翠路與寶山路口進入，先看入口步道圖，再選竹林短環線。",
@@ -18,7 +18,14 @@
     "photoSource": "https://hsinchuemap.tw/admin/storage/projects/3/hccg/hccg-attraction-manage/items/01M8QP5KNDKNPNFYEA7VZAT4SK.webp",
     "website": "https://tourism.hccg.gov.tw/chtravel/app/travel/view?id=28&module=travel&serno=62c4652e-5d2a-4834-a334-44498c7bbfba",
     "width": 1280,
-    "height": 960
+    "height": 960,
+    "history": "試驗場留下的樹種配置，使這片山坡和十八尖山的鋪面主線呈現兩種不同的林地面貌。",
+    "observation": "從入口看路線圖，走竹林短環線時比較竹叢與闊葉林下的光線；看植物解說牌，再辨識林下幼苗與高處的樹冠。",
+    "faqQuestion": "雨後仍想安排親子散步怎麼走？",
+    "faqAnswer": "把植物園泥徑留給乾爽天氣；從寶山路一帶回市區，改到新竹公園走較易折返的湖邊路段。",
+    "gallery": [],
+    "management": "公園設施由市府維護；遊覽可從高翠路、寶山路口的入口開始。",
+    "managementSource": "https://pipe.hccg.gov.tw/Home/ContentPage?ID=1145&MID=4"
   },
   {
     "slug": "tsing-hua-university",
@@ -39,7 +46,14 @@
     "photoSource": "https://hsinchuemap.tw/admin/storage/projects/3/hccg/hccg-attraction-manage/items/01M8DHA0ZT89PV7Y2BZ8K83AA8.webp",
     "website": "",
     "width": 1280,
-    "height": 960
+    "height": 960,
+    "history": "後山梅園紀念清華大學首任校長梅貽琦，校園中的紀念空間與日常教學區相連。",
+    "observation": "由光復路校門往高處走，留意教學區開闊的道路如何轉入梅園坡地與樹蔭。",
+    "faqQuestion": "錯過梅花季還適合走梅園嗎？",
+    "faqAnswer": "可以把梅園當成校園散步折返點。想看花則先查校方訊息，再決定是否特地往後山。",
+    "gallery": [],
+    "management": "管理或營運單位為國立清華大學。",
+    "managementSource": ""
   },
   {
     "slug": "generals-village",
@@ -60,7 +74,14 @@
     "photoSource": "https://hsinchuemap.tw/admin/storage/projects/3/hccg/hccg-attraction-manage/items/01M8QPZP6K6RNSTDQ7H3P54H1Y.webp",
     "website": "",
     "width": 1280,
-    "height": 960
+    "height": 960,
+    "history": "戰後高階軍官宿舍保留住宅群與巷弄，活化後成為圖書資訊與藝文活動空間。",
+    "observation": "先看院牆、入口與房舍的相對位置，再看公共展間如何沿用住宅的格局。",
+    "faqQuestion": "沒有展覽還能看什麼？",
+    "faqAnswer": "以公開巷道與庭院為主，看小巷如何連起一戶一戶的住宅；個別館舍依公告開放。",
+    "gallery": [],
+    "management": "管理或營運單位為新竹市政府文化局。",
+    "managementSource": ""
   },
   {
     "slug": "jingxin-lake",
@@ -81,7 +102,14 @@
     "photoSource": "https://hsinchuemap.tw/admin/storage/projects/3/hccg/hccg-attraction-manage/items/01M8DH5TTMN6JJCMV7XV6CM276.webp",
     "website": "",
     "width": 1280,
-    "height": 960
+    "height": 960,
+    "history": "科學園區內的靜心湖把自然水岸、庭園與公共藝術放在同一個步行尺度。",
+    "observation": "在太極廣場看朱銘雕塑，再沿白牆、紅窗與九曲橋的方向辨認水岸與庭園的交界。",
+    "faqQuestion": "想走短程從哪裡折返？",
+    "faqAnswer": "從竹村七路到湖岸後挑一個可坐下看水的位置。走到庭園前便可原路回去，不必把每段橋廊走完。",
+    "gallery": [],
+    "management": "管理或營運單位為新竹科學園區管理局。",
+    "managementSource": ""
   },
   {
     "slug": "science-park-exploration-museum",
@@ -102,13 +130,20 @@
     "photoSource": "https://hsinchuemap.tw/admin/storage/projects/3/hccg/hccg-attraction-manage/items/01M47KSSXZ7QE9SX67HZBJ175B.webp",
     "website": "",
     "width": 748,
-    "height": 561
+    "height": 561,
+    "history": "館舍沿用竹科成立初期的標準廠房，把園區的產業沿革保留在原有建築中。",
+    "observation": "先看場館外觀的廠房尺度，再進館用沿革展理解企業為什麼最初使用標準廠房。",
+    "faqQuestion": "週末適合把探索館排進行程嗎？",
+    "faqAnswer": "館方平日開放；週末可改排靜心湖，將探索館留給平日。",
+    "gallery": [],
+    "management": "管理或營運單位為新竹科學園區管理局。",
+    "managementSource": ""
   },
   {
     "slug": "big-chimney",
     "name": "大煙囪下的家",
     "group": "山林與竹科",
-    "operator": "",
+    "operator": "新竹市文化局、陽明交大六燃保溫團隊",
     "fee": "",
     "lead": "高聳混凝土煙囪屬於二戰時期燃料廠遺構。把工業構造和戰後眷村生活一起看，才能理解這個街區如何被再利用。",
     "route": "從建美路入口進場，先在開放區看煙囪，再看當日開放的展覽。",
@@ -123,13 +158,20 @@
     "photoSource": "https://hsinchuemap.tw/admin/storage/projects/3/hccg/hccg-attraction-manage/items/01M831A3B3JCM2KP6GPZJG3XHA.webp",
     "website": "",
     "width": 1280,
-    "height": 854
+    "height": 854,
+    "history": "日治末期的燃料廠遺構保存了戰時工業生產與戰後聚落再利用的線索。",
+    "observation": "在開放區比較煙囪的垂直輪廓與周圍低矮房舍，再看展覽如何連起軍事生產和居民生活。",
+    "faqQuestion": "館舍休息時還能怎麼看？",
+    "faqAnswer": "從建美路公共區域看煙囪位置和街廓，不入圍欄內；展覽另排開館時段。",
+    "gallery": [],
+    "management": "這處六燃保溫基地的展覽由新竹市文化局與陽明交大六燃保溫團隊合作。",
+    "managementSource": "https://bombing.shinchiku.act.nycu.edu.tw/"
   },
   {
     "slug": "qingcao-lake",
     "name": "青草湖",
     "group": "山林與竹科",
-    "operator": "新竹市政府城市行銷處",
+    "operator": "新竹市政府",
     "fee": "湖岸散步免費，水上活動另計",
     "lead": "這座人工湖起初用於蓄水與灌溉，現在可沿湖走，在水岸看丘陵、樹影與橋面。",
     "route": "沿明湖路抵達湖區，先走近岸步道，再依當天日照和體力決定折返點。",
@@ -144,7 +186,22 @@
     "photoSource": "https://hsinchuemap.tw/admin/storage/projects/3/hccg/hccg-attraction-manage/gallery/01M7RWBRXPX0M3NSYACV8DBHDV.webp",
     "website": "",
     "width": 1280,
-    "height": 850
+    "height": 850,
+    "history": "青草湖由農業用水設施轉為新竹市民的湖畔休憩地。",
+    "observation": "沿岸走一段後找一處開闊位置，對照蓄水湖面、周圍丘陵和人工步道的相對高度。",
+    "faqQuestion": "只散步也需要預約嗎？",
+    "faqAnswer": "可直接在開放的湖岸步行；想安排水上活動，再查業者與市府當日資訊。",
+    "gallery": [
+      {
+        "path": "/images/nearby/qingcao-lake-detail.webp",
+        "alt": "青草湖跨湖橋與岸邊林木",
+        "width": 1100,
+        "height": 825,
+        "source": "https://hsinchuemap.tw/admin/storage/projects/3/hccg/hccg-attraction-manage/gallery/01M8TM9YBD0JPQ9SDGPH1TF9XW.webp"
+      }
+    ],
+    "management": "湖岸公共設施由市府維護；水域遊憩依管理公告及各項活動規則安排。",
+    "managementSource": "https://pipe.hccg.gov.tw/Home/ContentPage?ID=1145&MID=4"
   },
   {
     "slug": "hsinchu-zoo",
@@ -165,13 +222,20 @@
     "photoSource": "https://hsinchuemap.tw/admin/storage/projects/3/hccg/hccg-attraction-manage/items/01M8QSRNR7W62K1BFJQ1V8MZE4.webp",
     "website": "https://zoo-info.hccg.gov.tw/visit/price/",
     "width": 1280,
-    "height": 960
+    "height": 960,
+    "history": "動物園自 1936 年在這裡發展，改建後重整步道與展示空間。",
+    "observation": "從兩個不同高度觀察同一展區，比較地形、水池與遮蔭如何影響動物選擇的停留位置。",
+    "faqQuestion": "孩子想看某種動物，該怎麼安排？",
+    "faqAnswer": "先看園內圖和當日公告，將那個展區放在前段。動物休息或退到遮蔽處時，先走其他展區再回來。",
+    "gallery": [],
+    "management": "管理或營運單位為新竹市立動物園。",
+    "managementSource": ""
   },
   {
     "slug": "hsinchu-park",
     "name": "新竹公園",
     "group": "新竹公園與站前",
-    "operator": "",
+    "operator": "新竹市政府",
     "fee": "公園戶外區免費，館舍各自售票或管理",
     "lead": "1916 年開始闢建的都市公園，以麗池和林蔭水岸串起園路，順路可參觀不同館舍。",
     "route": "從食品路進園，先繞麗池，再依興趣接孔廟或玻璃工藝博物館。",
@@ -186,13 +250,20 @@
     "photoSource": "https://hsinchuemap.tw/admin/storage/projects/3/hccg/hccg-attraction-manage/items/01M8QSJ6XKC909BADZAKYPNCK4.webp",
     "website": "",
     "width": 1280,
-    "height": 960
+    "height": 960,
+    "history": "1916 年闢建的城市公園保留麗池與林蔭格局，逐步串起文化與休憩設施。",
+    "observation": "沿麗池換幾個角度，看園路、植栽和水面的關係，再走到孔廟廣場比較開放空間的尺度。",
+    "faqQuestion": "親子走多久適合折返？",
+    "faqAnswer": "以麗池當折返點即可；還有體力再從公園加走動物園，兩段分開安排。",
+    "gallery": [],
+    "management": "公園公共設施由市府維護；園內動物園、博物館等館舍各有入場規則。",
+    "managementSource": "https://pipe.hccg.gov.tw/Home/ContentPage?ID=1145&MID=4"
   },
   {
     "slug": "confucius-temple",
     "name": "新竹孔廟",
     "group": "新竹公園與站前",
-    "operator": "",
+    "operator": "新竹市政府",
     "fee": "",
     "lead": "源自 1824 年的學宮，1959 年遷至新竹公園。順著入口看櫺星門、泮池和大成殿，能讀出文廟的空間次序。",
     "route": "從公園路抵達廣場，沿中軸線看建築；有典禮時依現場引導。",
@@ -207,7 +278,14 @@
     "photoSource": "https://hsinchuemap.tw/admin/storage/projects/3/hccg/hccg-attraction-manage/items/01M7S5QDJSZ5104K16CHZT0DH1.webp",
     "website": "",
     "width": 1280,
-    "height": 854
+    "height": 854,
+    "history": "清代學宮在 1959 年遷建至現址，原有部分構件隨文廟文化保留下來。",
+    "observation": "由櫺星門對向大成殿，比較門、泮池與正殿的排列，感受祭孔空間如何逐步向內展開。",
+    "faqQuestion": "遇到祭孔典禮時去哪裡看？",
+    "faqAnswer": "先看主辦公告和現場觀禮動線，避開隊伍與祭儀空間；平日可按中軸觀察外觀。",
+    "gallery": [],
+    "management": "孔廟廣場由新竹市政府列入公園場地管理，祭孔典禮按市府當年活動安排。",
+    "managementSource": "https://dep-tourism.hccg.gov.tw/uploaddowndoc?file=downloadfile%2F202403140850210.pdf&flag=doc"
   },
   {
     "slug": "glass-museum",
@@ -228,7 +306,22 @@
     "photoSource": "https://hsinchuemap.tw/admin/storage/projects/3/hccg/hccg-attraction-manage/gallery/01M8T5JWJDKQ77NSQXX1J7EFKR.webp",
     "website": "https://culture.hccg.gov.tw/",
     "width": 1280,
-    "height": 960
+    "height": 960,
+    "history": "玻璃工藝博物館沿用 1936 年落成的州自治會館，讓工藝展覽與歷史館舍同場呈現。",
+    "observation": "先在屋外看面磚和洗石子的交界，再在室內看玻璃對光線的折射、透色和表面肌理。",
+    "faqQuestion": "玻璃工坊和博物館需要分開安排嗎？",
+    "faqAnswer": "兩處有各自動線與參觀規則。想看館藏先認玻工館入口；想看製作流程再查工坊活動。",
+    "gallery": [
+      {
+        "path": "/images/nearby/glass-museum-detail.webp",
+        "alt": "玻璃工藝博物館側面與館前廣場",
+        "width": 1100,
+        "height": 825,
+        "source": "https://hsinchuemap.tw/admin/storage/projects/3/hccg/hccg-attraction-manage/gallery/01M8T5NRDS1VA9TQB9Q7JVRGQJ.webp"
+      }
+    ],
+    "management": "管理或營運單位為新竹市政府文化局。",
+    "managementSource": ""
   },
   {
     "slug": "hsinchu-station",
@@ -249,13 +342,28 @@
     "photoSource": "https://hsinchuemap.tw/admin/storage/projects/3/hccg/hccg-attraction-manage/gallery/01M8QQ7MMMRG3QE17Y29V7A5Z5.webp",
     "website": "https://www.railway.gov.tw/",
     "width": 1280,
-    "height": 960
+    "height": 960,
+    "history": "1913 年興建的站房至今仍服務臺鐵，是舊城向外連接的起點。",
+    "observation": "站前先看鐘塔和中軸，再偏側觀察窗列與屋頂在立面上形成的節奏。",
+    "faqQuestion": "不搭車也能看站房嗎？",
+    "faqAnswer": "站前公共廣場就能看到正立面與鐘塔。想看剪票區內部需依臺鐵規定。",
+    "gallery": [
+      {
+        "path": "/images/nearby/hsinchu-station-detail.webp",
+        "alt": "新竹車站的鐘塔與站房屋頂",
+        "width": 1100,
+        "height": 825,
+        "source": "https://hsinchuemap.tw/admin/storage/projects/3/hccg/hccg-attraction-manage/gallery/01M8QQ99W3T4ZQNA4PNR13ZWF7.webp"
+      }
+    ],
+    "management": "管理或營運單位為臺灣鐵路公司。",
+    "managementSource": ""
   },
   {
     "slug": "railway-art-village",
     "name": "新竹市鐵道藝術村",
     "group": "新竹公園與站前",
-    "operator": "",
+    "operator": "新竹市政府文化局",
     "fee": "",
     "lead": "舊貨運倉庫改為展覽與創作空間。磚牆、木屋架和月台是理解鐵路後勤用途的三個觀察點。",
     "route": "由花園街園區入口走到貨運月台，再進當日開放的展間。",
@@ -270,7 +378,14 @@
     "photoSource": "https://hsinchuemap.tw/admin/storage/projects/3/hccg/hccg-attraction-manage/items/01M8QR1MG3GAAPCQT8KT2ZFWXX.webp",
     "website": "",
     "width": 1280,
-    "height": 960
+    "height": 960,
+    "history": "原臺鐵貨運倉庫經保存活化，把運輸空間改成藝術展覽和工作場地。",
+    "observation": "站在舊貨運月台看磚牆、挑高木屋架與貨物進出方向，對照現在的藝文用途。",
+    "faqQuestion": "從臺鐵站可以穿過月台走過去嗎？",
+    "faqAnswer": "請走市區道路到花園街園區入口，鐵路軌道與營運月台依管制動線通行。",
+    "gallery": [],
+    "management": "鐵道藝術村為新竹市文化局藝文館舍，展覽與駐村空間依場館安排開放。",
+    "managementSource": "https://www.dpps.hc.edu.tw/uploads/1646705576266mrhOK0lj.pdf"
   },
   {
     "slug": "zhulian-temple",
@@ -291,13 +406,20 @@
     "photoSource": "https://hsinchuemap.tw/admin/storage/projects/3/hccg/hccg-attraction-manage/items/01M8QY907G02SPPTJP1AM4E9FP.webp",
     "website": "https://jhulian.org.tw/",
     "width": 1280,
-    "height": 960
+    "height": 960,
+    "history": "南門外的觀音信仰在竹蓮寺延續，七娘媽等民俗也讓廟埕承接地方生活。",
+    "observation": "從廟埕看剪黏屋脊，再到開放處看木雕和彩繪在屋簷下的層次。",
+    "faqQuestion": "想看七娘媽相關活動何時來？",
+    "faqAnswer": "先查寺方該年七夕活動公告；日常參觀可把重點放在廟埕及屋脊工藝。",
+    "gallery": [],
+    "management": "管理或營運單位為新竹竹蓮寺。",
+    "managementSource": ""
   },
   {
     "slug": "east-gate",
     "name": "東門城",
     "group": "竹塹舊城",
-    "operator": "新竹市政府城市行銷處",
+    "operator": "新竹市政府",
     "fee": "戶外免費",
     "lead": "1829 年完工的迎曦門，是竹塹城現存的城門。近看石基交錯砌疊，再抬頭對照上方城樓。",
     "route": "從東門圓環的人行動線看全景；走向護城河一側接舊城散步。",
@@ -312,13 +434,20 @@
     "photoSource": "https://hsinchuemap.tw/admin/storage/projects/3/hccg/hccg-attraction-manage/items/01M8T5TYWNAWRJJJC8RFBV4BG1.webp",
     "website": "https://nchdb.boch.gov.tw/assets/overview/monument/19850819000054",
     "width": 1280,
-    "height": 960
+    "height": 960,
+    "history": "迎曦門於 1829 年完工，是竹塹城留下的清代城門。",
+    "observation": "先辨認原有石砌基座，再向上看經改建的城樓，留意上下兩部分材料的差別。",
+    "faqQuestion": "從哪一側接護城河比較順？",
+    "faqAnswer": "從圓環外側沿合法人行動線往護城河，先拍城門全景後再下到開放河岸。",
+    "gallery": [],
+    "management": "東門城列入市府公共場地管理，城門外觀可循人行動線欣賞。",
+    "managementSource": "https://dep-tourism.hccg.gov.tw/uploaddowndoc?file=downloadfile%2F202403140850210.pdf&flag=doc"
   },
   {
     "slug": "city-moat",
     "name": "護城河",
     "group": "竹塹舊城",
-    "operator": "新竹市政府城市行銷處",
+    "operator": "新竹市政府",
     "fee": "戶外免費",
     "lead": "清代城防的水道成為市中心綠帶，沿岸可把舊城門與今日街廓接起來看。",
     "route": "由東門城接河岸，沿民族路方向走，看橋與沿岸街景。",
@@ -333,13 +462,20 @@
     "photoSource": "https://hsinchuemap.tw/admin/storage/projects/3/hccg/hccg-attraction-manage/items/01M8T52M0ES4TMDHGDN2MHWN7B.webp",
     "website": "",
     "width": 1280,
-    "height": 960
+    "height": 960,
+    "history": "清代護城河曾和城牆防禦系統相連，今日成為舊城的水岸綠帶。",
+    "observation": "走到跨橋時暫停回望，從橋位看昔日城防水路如何嵌入現代街廓。",
+    "faqQuestion": "帶推車遇到階梯怎麼走？",
+    "faqAnswer": "可留在道路層的人行道，選有平緩出入口的段落下到水岸；回到東門城也容易折返。",
+    "gallery": [],
+    "management": "護城河沿線的公共步道由市府管理維護。",
+    "managementSource": "https://pipe.hccg.gov.tw/Home/ContentPage?ID=1145&MID=4"
   },
   {
     "slug": "east-gate-market",
     "name": "東門市場",
     "group": "竹塹舊城",
-    "operator": "",
+    "operator": "新竹市政府產業發展處",
     "fee": "入場免費，各攤消費另計",
     "lead": "東門市場從早期服飾與生鮮商場發展成日夜皆有生活感的市場，白天看攤商，傍晚另有餐飲時段。",
     "route": "從大同路入口進市場，在主通道選幾條橫巷穿行，再回到原入口。",
@@ -354,7 +490,14 @@
     "photoSource": "https://hsinchuemap.tw/admin/storage/projects/3/hccg/hccg-attraction-manage/items/01M8QQSF74ZTAC7RRN2VRXEAMS.webp",
     "website": "",
     "width": 1280,
-    "height": 960
+    "height": 960,
+    "history": "東門市場曾匯聚生鮮與服飾商家，後來有餐飲與創業者進駐，日夜使用方式也跟著改變。",
+    "observation": "從大同路進入後，在主走道看攤位格局，再比較橫巷裡招牌與店面經營方式。",
+    "faqQuestion": "想逛傳統市場和吃晚餐，要選同一時間嗎？",
+    "faqAnswer": "白天可看生鮮與街坊採買，晚餐前後可找餐飲攤商。指定店家先看各自營業時間。",
+    "gallery": [],
+    "management": "東門市場屬公有零售市場，市場管理員受市府產業發展處監督。各店攤營業時段自行安排。",
+    "managementSource": "https://law.hccg.gov.tw/LawContent.aspx?id=FL021058"
   },
   {
     "slug": "city-god-temple",
@@ -375,7 +518,14 @@
     "photoSource": "https://hsinchuemap.tw/admin/storage/projects/3/hccg/hccg-attraction-manage/items/01M8T548HFFHV8AXXBZSDFRM19.webp",
     "website": "https://www.weiling.org.tw/",
     "width": 1280,
-    "height": 960
+    "height": 960,
+    "history": "都城隍廟始建於 1748 年，廟埕、祭典和周邊小吃共同構成舊城日常。",
+    "observation": "先從廟埕邊看屋脊與門面，再沿開放動線入殿看不同空間如何承接香客。",
+    "faqQuestion": "人潮多時怎麼走比較順？",
+    "faqAnswer": "先沿廟埕邊緣看外觀，到殿內時順著香客動線走；要吃小吃可走完祭祀區再停留。",
+    "gallery": [],
+    "management": "管理或營運單位為新竹都城隍廟。",
+    "managementSource": ""
   },
   {
     "slug": "hsinchu-prefectural-hall",
@@ -396,7 +546,14 @@
     "photoSource": "https://hsinchuemap.tw/admin/storage/projects/3/hccg/hccg-attraction-manage/items/01M8QSNM416FR302H3JX3SWSRB.webp",
     "website": "https://www.hccg.gov.tw/",
     "width": 1280,
-    "height": 960
+    "height": 960,
+    "history": "1920 年代興建的州廳至今仍是市政府辦公廳舍。",
+    "observation": "在中正路對照門廊、對稱翼樓與磚造立面，再從轉角看建築如何面向主街。",
+    "faqQuestion": "可以走進辦公廳舍參觀嗎？",
+    "faqAnswer": "一般行程安排街道外觀即可，室內參觀按市府活動或公務動線辦理。",
+    "gallery": [],
+    "management": "管理或營運單位為新竹市政府。",
+    "managementSource": ""
   },
   {
     "slug": "hsinchu-art-museum",
@@ -417,7 +574,14 @@
     "photoSource": "https://hsinchuemap.tw/admin/storage/projects/3/hccg/hccg-attraction-manage/items/01M7S5K98E9Q7KEPEKJ6Q2RCME.webp",
     "website": "",
     "width": 1280,
-    "height": 854
+    "height": 854,
+    "history": "1925 年興建的街役場活化為美術館，讓當代藝術進入舊行政建築。",
+    "observation": "入館前看窗列與門面比例，入館後再留意展間如何融入原有樓層。",
+    "faqQuestion": "空檔想安排下一個室內點去哪？",
+    "faqAnswer": "先查中央路附近場館的當期展覽；想接電影史可沿舊城街道走向影像博物館。",
+    "gallery": [],
+    "management": "管理或營運單位為新竹市政府文化局。",
+    "managementSource": ""
   },
   {
     "slug": "image-museum",
@@ -438,7 +602,14 @@
     "photoSource": "https://hsinchuemap.tw/admin/storage/projects/3/hccg/hccg-attraction-manage/items/01M7S60GW30BP3XZX5W104JX4G.webp",
     "website": "",
     "width": 1280,
-    "height": 854
+    "height": 854,
+    "history": "館舍源於 1933 年啟用的有樂館，戰後改作國民大戲院，後來成為影像展示空間。",
+    "observation": "從中正路入口看歷史戲院立面，再用館內展覽對照放映、座席與城市娛樂史。",
+    "faqQuestion": "看電影可以直接到場嗎？",
+    "faqAnswer": "先查當日放映或影展公告，按場次和公布的入場方式安排抵達時間。",
+    "gallery": [],
+    "management": "管理或營運單位為新竹市政府文化局。",
+    "managementSource": ""
   },
   {
     "slug": "fire-museum",
@@ -459,7 +630,14 @@
     "photoSource": "https://hsinchuemap.tw/admin/storage/projects/3/hccg/hccg-attraction-manage/items/01M8QR5C59NDD5N318BB1TXJD6.webp",
     "website": "",
     "width": 1280,
-    "height": 960
+    "height": 960,
+    "history": "1936 年的消防廳舍原以瞭望塔監看城市，現在兼有消防展示與勤務。",
+    "observation": "先從街道找八角塔頂，再進開放展區比較早期消防器材與現代防災展示。",
+    "faqQuestion": "可以參觀鐘樓嗎？",
+    "faqAnswer": "參觀以館方公告的開放樓層為準；瞭望塔外觀可從公共人行區拍攝。",
+    "gallery": [],
+    "management": "管理或營運單位為新竹市消防局。",
+    "managementSource": ""
   },
   {
     "slug": "hsin-chipin-residence",
@@ -480,13 +658,20 @@
     "photoSource": "https://hsinchuemap.tw/admin/storage/projects/3/hccg/hccg-attraction-manage/items/01M8QPE34HGN359AFSSCM76SNA.webp",
     "website": "https://reurl.cc/a9YnzX",
     "width": 1280,
-    "height": 960
+    "height": 960,
+    "history": "辛志平接任新竹中學校長後居於此，官舍也留下戰後教育工作者的生活史。",
+    "observation": "從庭院看歇山屋頂，再找木柱外露的牆面與屋簷之下的廊道。",
+    "faqQuestion": "進日式官舍要注意什麼？",
+    "faqAnswer": "先留意門檻和鞋履規則；遇到室內展覽時依館方指引，不碰觸木構與陳設。",
+    "gallery": [],
+    "management": "管理或營運單位為新竹市政府文化局。",
+    "managementSource": ""
   },
   {
     "slug": "north-gate-street",
     "name": "北門大街",
     "group": "竹塹舊城",
-    "operator": "",
+    "operator": "新竹市政府（公共街道）",
     "fee": "街區免費，各店消費另計",
     "lead": "北門大街曾是竹塹城對外交通與商貿的路線。沿街比較不同時代的立面，能把近在咫尺的宗祠、店屋和老廟連成一段。",
     "route": "從城隍廟一端接北門街，沿老屋向長和宮方向散步。",
@@ -501,7 +686,14 @@
     "photoSource": "https://hsinchuemap.tw/admin/storage/projects/3/hccg/hccg-attraction-manage/items/01M8QP9ZN5CKX5Z3FR1EKJWVWF.webp",
     "website": "",
     "width": 1280,
-    "height": 960
+    "height": 960,
+    "history": "北門大街位於舊城出口一帶，曾把城內生活與往舊港的貿易往來接起來。",
+    "observation": "沿街辨認店屋、宗祠與廟宇的門面差別，從騎樓與街寬想像行人和貨物的動線。",
+    "faqQuestion": "只能選一段從哪裡走？",
+    "faqAnswer": "從城隍廟一端往長和宮走，沿同一條街就能比較老店屋和宗教建築。",
+    "gallery": [],
+    "management": "北門大街是公共街道，沿街宗祠、廟宇、民宅和店家各自管理。",
+    "managementSource": ""
   },
   {
     "slug": "changhe-temple",
@@ -522,7 +714,14 @@
     "photoSource": "https://hsinchuemap.tw/admin/storage/projects/3/hccg/hccg-attraction-manage/items/01M8QP0XGN09ANFTT1YC73V432.webp",
     "website": "",
     "width": 1280,
-    "height": 960
+    "height": 960,
+    "history": "長和宮於 1742 年興建，昔日北門外商旅往舊港時會經過一帶。",
+    "observation": "先從北門街看廟口的位置，再近看廟門和屋脊如何面向商業街道。",
+    "faqQuestion": "怎麼順遊北門大街？",
+    "faqAnswer": "從廟口沿北門街向舊城方向走，挑幾處公開街角看騎樓與店屋，再接城隍廟。",
+    "gallery": [],
+    "management": "管理或營運單位為新竹長和宮。",
+    "managementSource": ""
   },
   {
     "slug": "military-dependents-museum",
@@ -543,7 +742,14 @@
     "photoSource": "https://hsinchuemap.tw/admin/storage/projects/3/hccg/hccg-attraction-manage/items/01M8QQMD2P52N3G63GT79XBZQ4.webp",
     "website": "",
     "width": 1280,
-    "height": 960
+    "height": 960,
+    "history": "2002 年開館的博物館以軍眷文物與口述歷史呈現戰後日常。",
+    "observation": "先看眷村分布和時代背景，再到居家展示比較家具、器皿和家庭生活尺度。",
+    "faqQuestion": "和將軍村兩處怎麼選？",
+    "faqAnswer": "想看文物與歷史脈絡先到博物館；想走進保留巷弄與住宅格局的街區，可再去將軍村。",
+    "gallery": [],
+    "management": "管理或營運單位為新竹市政府文化局。",
+    "managementSource": ""
   },
   {
     "slug": "black-bat-museum",
@@ -564,7 +770,14 @@
     "photoSource": "https://hsinchuemap.tw/admin/storage/projects/3/hccg/hccg-attraction-manage/items/01M8QQ9E0APXX9NG38GH9BFC16.webp",
     "website": "",
     "width": 1280,
-    "height": 960
+    "height": 960,
+    "history": "館舍位於昔日營區位置，陳列中隊史料、照片與相關文物。",
+    "observation": "先看展場的時間線，再對照館前飛行公園如何以裝置呈現飛行主題。",
+    "faqQuestion": "同行孩子只想戶外活動怎麼安排？",
+    "faqAnswer": "可先走館前飛行公園，想了解裝置背後的歷史，再進開放館區看照片及文字。",
+    "gallery": [],
+    "management": "管理或營運單位為新竹市政府文化局。",
+    "managementSource": ""
   },
   {
     "slug": "martial-arts-hall",
@@ -585,7 +798,14 @@
     "photoSource": "https://hsinchuemap.tw/admin/storage/projects/3/hccg/hccg-attraction-manage/items/01M8QQJCPEVWTK0RKZS233Q3HV.webp",
     "website": "",
     "width": 1280,
-    "height": 960
+    "height": 960,
+    "history": "昔日少年刑務所的演武場修復後成為古蹟藝文館。",
+    "observation": "從院落看屋身與低伸屋簷，再進館用展覽對照這棟建築在刑務所場域中的位置。",
+    "faqQuestion": "常設展和特展怎麼排？",
+    "faqAnswer": "先由常設內容讀懂場域，還有時間再看當期特展，出發前可先查文化局展訊。",
+    "gallery": [],
+    "management": "管理或營運單位為新竹市政府文化局。",
+    "managementSource": ""
   },
   {
     "slug": "living-arts-center",
@@ -606,13 +826,20 @@
     "photoSource": "https://hsinchuemap.tw/admin/storage/projects/3/hccg/hccg-attraction-manage/items/01M8QPZJZVNJD61ME00NPCSFH4.webp",
     "website": "",
     "width": 1280,
-    "height": 960
+    "height": 960,
+    "history": "1921 年落成的新竹公會堂曾是市民集會場所，今日延續藝文用途。",
+    "observation": "從公開戶外區沿外牆換角度，找不同立面窗列和門廊如何形成各自入口。",
+    "faqQuestion": "館內有特別活動能直接進去嗎？",
+    "faqAnswer": "展覽與活動各有公告，抵達前先看活動是否需要報名；一般可先走開放戶外區。",
+    "gallery": [],
+    "management": "管理或營運單位為國立新竹生活美學館。",
+    "managementSource": ""
   },
   {
     "slug": "prefectural-library",
     "name": "新竹州圖書館",
     "group": "竹塹舊城",
-    "operator": "",
+    "operator": "新光人壽（所有權人）、星巴克新竹州圖門市（營運）",
     "fee": "",
     "lead": "1925 年完工的州圖書館，戰後曾繼續作為公共圖書館。今日可由文化街看修復後的臨街面貌。",
     "route": "從文化街抵達，先看臨街外觀，再沿街接美術館或州廳。",
@@ -627,7 +854,14 @@
     "photoSource": "https://hsinchuemap.tw/admin/storage/projects/3/hccg/hccg-attraction-manage/items/01M8QNB4JSKR5EXMWS39WF36WX.webp",
     "website": "",
     "width": 1280,
-    "height": 960
+    "height": 960,
+    "history": "1925 年完工的州圖書館曾長期提供閱讀服務，修復後保留街角歷史建物。",
+    "observation": "從文化街仔細看窗框、館舍前緣與街道比例，進入現營業空間可再看保存的室內格局。",
+    "faqQuestion": "這裡可以借書嗎？",
+    "faqAnswer": "現址有營業門市，日常遊覽可看古蹟外觀和門市開放空間。",
+    "gallery": [],
+    "management": "新光人壽持有古蹟建物，館內現由星巴克新竹州圖門市營運。",
+    "managementSource": "https://www.starbucks.com.tw/stores/special/stores_special_hsinchu-state-library.jspx"
   },
   {
     "slug": "water-intake-museum",
@@ -648,7 +882,14 @@
     "photoSource": "https://hsinchuemap.tw/admin/storage/projects/3/hccg/hccg-attraction-manage/items/01M8DH90S49RD814DBGKJSXR4N.webp",
     "website": "",
     "width": 1280,
-    "height": 960
+    "height": 960,
+    "history": "新竹水道在 1929 年完工供水，取水口保留城市從伏流水取水的工程線索。",
+    "observation": "先從展示辨認水從哪裡來，再看機房與唧筒構造如何把水送進城市供水系統。",
+    "faqQuestion": "帶孩子看展先看哪一段？",
+    "faqAnswer": "先從「水從哪裡來」讀起，再找對應的機械與管線，比直接閱讀工程年份容易理解。",
+    "gallery": [],
+    "management": "管理或營運單位為新竹市政府文化局。",
+    "managementSource": ""
   },
   {
     "slug": "north-gate-cathedral",
@@ -669,13 +910,20 @@
     "photoSource": "https://hsinchuemap.tw/admin/storage/projects/3/hccg/hccg-attraction-manage/items/01M83EJMC2QN7FJAPBEQ7PSZHJ.webp",
     "website": "",
     "width": 1280,
-    "height": 854
+    "height": 854,
+    "history": "1958 年落成的聖母聖心主教座堂，是桃竹苗天主教信仰的重要場域。",
+    "observation": "從中正路看雙尖塔和長窗，把門廊與高度較低的街屋放在同一視線。",
+    "faqQuestion": "彌撒時間適合拍攝嗎？",
+    "faqAnswer": "有禮儀時請保持安靜並讓出動線；想安心拍立面可在公共人行區取景。",
+    "gallery": [],
+    "management": "管理或營運單位為天主教新竹教區。",
+    "managementSource": ""
   },
   {
     "slug": "long-en-canal",
     "name": "隆恩圳",
     "group": "舊城以北與東勢",
-    "operator": "",
+    "operator": "新竹市政府（市區公共步道）",
     "fee": "戶外免費",
     "lead": "隆恩圳自清代引水灌溉竹塹，三民路一帶的水岸保存了昔日圳道在城市中的位置。",
     "route": "以三民路段為起點，沿公開步道看跨橋與兩側街廓。",
@@ -690,7 +938,14 @@
     "photoSource": "https://hsinchuemap.tw/admin/storage/projects/3/hccg/hccg-attraction-manage/items/01M8TM4KM3QZ0RWM1WGF4W8GCX.webp",
     "website": "",
     "width": 1280,
-    "height": 960
+    "height": 960,
+    "history": "隆恩圳曾引頭前溪水灌溉竹塹，三民路附近如今可沿保留水道理解聚落變化。",
+    "observation": "挑一座開放小橋看兩側街廓，對照過去的灌溉水路如何穿過今日街區。",
+    "faqQuestion": "和舊城護城河有什麼不同？",
+    "faqAnswer": "隆恩圳以灌溉發展，護城河源自城防；同天步行可分別看水道怎麼影響街廓。",
+    "gallery": [],
+    "management": "本頁介紹三民路一帶的公共水岸步道。市區步行空間依新竹市政府公共設施公告。",
+    "managementSource": ""
   },
   {
     "slug": "xiangshan-station",
@@ -711,13 +966,20 @@
     "photoSource": "https://hsinchuemap.tw/admin/storage/projects/3/hccg/hccg-attraction-manage/items/01M8QNXXAX963XWYZ2QB9CCJXJ.webp",
     "website": "https://tip.railway.gov.tw/tra-tip-web/tip/tip00H/tipH41/viewStaInfo/1230",
     "width": 1280,
-    "height": 960
+    "height": 960,
+    "history": "香山木造站房保留日式入母屋造，至今仍是臺鐵在用車站。",
+    "observation": "由站前找偏在一端的玄關，再看長形站房、支撐簷廊的柱子和屋面轉折。",
+    "faqQuestion": "從香山站怎麼接賞蟹步道？",
+    "faqAnswer": "查下一班北上區間車到三姓橋，再依市府路線步行；濕地開放時段較短時，可先去賞蟹。",
+    "gallery": [],
+    "management": "管理或營運單位為國營臺灣鐵路股份有限公司。",
+    "managementSource": ""
   },
   {
     "slug": "xiangshan-wetland",
     "name": "香山濕地",
     "group": "香山海岸",
-    "operator": "",
+    "operator": "新竹市政府",
     "fee": "賞蟹步道免費",
     "lead": "退潮後，從香山濕地的賞蟹步道往泥灘看，找招潮蟹、和尚蟹與彈塗魚的動靜。濕地南北綿延，首次到訪可直接把賞蟹步道當作入口。",
     "route": "由臺鐵三姓橋站下車，沿中華路五段走至320巷向西，依市府交通導引抵達海洋保育教育中心與賞蟹步道。",
@@ -732,13 +994,20 @@
     "photoSource": "https://hsinchuemap.tw/admin/storage/projects/3/hccg/hccg-attraction-manage/items/01M8TMYDKG2DXM99JVT02PYR9C.webp",
     "website": "https://ssw.hccg.gov.tw/posts",
     "width": 1280,
-    "height": 960
+    "height": 960,
+    "history": "潮間帶連著泥灘與溪流，架高的賞蟹步道讓遊客能從固定動線觀察底棲生物。",
+    "observation": "走到彎曲路段停下，先看蟹洞和泥丸，再找正在泥灘活動的招潮蟹或彈塗魚。",
+    "faqQuestion": "乾潮卻遇到封閉怎麼辦？",
+    "faqAnswer": "依入口公告通行。封閉時可留在公開岸側，或改到海山漁港的公開觀景區。",
+    "gallery": [],
+    "management": "新竹市政府管理濱海野生動物保護區，並在香山濕地生態網發布賞蟹步道的開放安排。",
+    "managementSource": "https://www.forest.gov.tw/0007989"
   },
   {
     "slug": "haishan-fishing-harbor",
     "name": "海山漁港",
     "group": "香山海岸",
-    "operator": "",
+    "operator": "新竹市政府（漁港公共設施）",
     "fee": "",
     "lead": "海山漁港的觀海平台面向香山濕地南段。潮退可看蚵寮附近的潮間帶；天氣清朗時，傍晚則適合留在平台看西側海面。",
     "route": "從香山濕地賞蟹步道或香山車站出發，可安排計程車接駁，並先約好回程。以海山漁港觀海平台為目的地，抵達後循公開步道上平台。",
@@ -753,13 +1022,20 @@
     "photoSource": "https://hsinchuemap.tw/admin/storage/projects/3/hccg/hccg-attraction-manage/items/01M8QQSQPZ8M8SN6R3J0TNXFMH.webp",
     "website": "https://tourism.hccg.gov.tw/guide/attractions?item=3559",
     "width": 1280,
-    "height": 960
+    "height": 960,
+    "history": "海山漁港是新竹香山沿岸的漁業據點，漁港和濕地景觀在觀海平台交會。",
+    "observation": "向岸側看作業漁港，向海側辨認蚵寮和潮溝；退潮及滿潮可看到不同水線。",
+    "faqQuestion": "想看夕陽要幾點到？",
+    "faqAnswer": "查新竹當日日沒時間，提早約半小時到公開觀景區取景，並先安排回程接駁。",
+    "gallery": [],
+    "management": "新竹市政府辦理港區道路、碼頭及欄杆等公共設施改善，遊客依港區標示使用觀海空間。",
+    "managementSource": "https://www.cna.com.tw/postwrite/chi/444228"
   },
   {
     "slug": "naluowan-cultural-village",
     "name": "那魯灣文化聚落",
     "group": "香山海岸",
-    "operator": "",
+    "operator": "新竹市政府民政處",
     "fee": "",
     "lead": "從海山漁港轉進那魯灣街，海岸風景很快換成聚落廣場、觀景塔與半戶外廊道。2021 年啟用的文化場域延續了從臺東成功遷居新竹的阿美族居民的公共生活。",
     "route": "導航到那魯灣街57號。先看圓形廣場與公共廊道，有公開展演再依主辦方動線入場。也可先查香山巡迴線停靠與班次。",
@@ -774,13 +1050,20 @@
     "photoSource": "https://hsinchuemap.tw/admin/storage/projects/3/hccg/hccg-attraction-manage/items/01M8QRGEXQ8HA19PVC7MH0J15J.webp",
     "website": "https://dgservice.hccg.gov.tw/rentalItem.do?itemId=994&pcId=168&rule=guest",
     "width": 1280,
-    "height": 960
+    "height": 960,
+    "history": "這裡由來自臺東成功的阿美族居民逐步形成聚落，公共文化空間於 2021 年啟用。",
+    "observation": "先在圓形廣場辨認聚會空間，再看觀景塔、開放廊道和居民活動範圍如何分布。",
+    "faqQuestion": "沒遇到祭典還值得走一趟嗎？",
+    "faqAnswer": "可走開放廣場與廊道看文化場域的設計；參加展演或手作需查主辦方日期。",
+    "gallery": [],
+    "management": "文化聚落由新竹市政府民政處管理，廣場與活動場地依聚落管理規則使用。",
+    "managementSource": "https://law.hccg.gov.tw/LawContent.aspx?id=GL000132"
   },
   {
     "slug": "xiangshan-tianhou-temple",
     "name": "香山天后宮",
     "group": "香山海岸",
-    "operator": "",
+    "operator": "香山天后宮管理委員會",
     "fee": "",
     "lead": "早年香山天后宮面向海濱，如今仍可從廟埕理解聚落與舊海岸的關係。走近三川殿，可比較寬闊的中門與兩側小門，再看帶螺紋的抱鼓石。",
     "route": "由中華路五段420巷進入，到廟埕先看外觀，再沿寺廟開放動線參觀。從香山站過來先看地圖上的行人路線。",
@@ -795,18 +1078,25 @@
     "photoSource": "https://hsinchuemap.tw/admin/storage/projects/3/hccg/hccg-attraction-manage/items/01M8QP0VCKQDWEEWTPTXK03J8X.webp",
     "website": "https://ssw.hccg.gov.tw/viewpoint/9",
     "width": 1280,
-    "height": 960
+    "height": 960,
+    "history": "現有廟貌源自日治時期重修，三川殿可看到地方媽祖廟的門面工藝。",
+    "observation": "比較中央入口與兩側入口的寬度，再找抱鼓石、石柱和屋脊的細節。",
+    "faqQuestion": "能從香山車站步行來嗎？",
+    "faqAnswer": "先以中華路五段420巷的廟口為地圖終點，依行人動線走；不要為了抄近路穿越車道。",
+    "gallery": [],
+    "management": "香山天后宮管理委員會為文化資產保存者，廟內動線依廟方安排。",
+    "managementSource": "https://taiwangods.moi.gov.tw/html/cultural/3_0011.aspx?i=286"
   },
   {
     "slug": "xiangshan-harp-bridge",
     "name": "香山豎琴橋",
     "group": "香山海岸",
-    "operator": "",
+    "operator": "新竹市政府工務處",
     "fee": "",
-    "lead": "白色弧形橋身與斜張鋼纜跨過台61線。沿公開人行動線上橋，向西可看海面，回頭則能看橋身如何跨過道路。",
-    "route": "由香山海岸的地方道路尋找天橋引道；搭觀光巴士可先查香山線佳勝站班次，再依站牌指引前往。",
-    "photo": "從引道拍弧線與鋼纜的重疊；日沒前從橋面內側向西拍剪影，留出行人空間。",
-    "tips": "台61線車道禁止行人進入，從人行引道上橋。橋面風勢強時，改在開放的岸側觀景。",
+    "lead": "白色弧形橋身與斜張鋼纜跨過台61線。從開放岸側可看橋身與海岸，橋面通行依市府及現場公告。",
+    "route": "由地方道路尋找開放的橋外人行區。搭觀光巴士可先查香山線佳勝站，抵達後依現場管制動線觀景。",
+    "photo": "從開放人行區拍弧形橋身與鋼纜重疊；日沒前可把天色留作背景。",
+    "tips": "請走開放人行動線，不進入台61線車道或封閉引道。遇到橋面管制，留在岸側觀景。",
     "address": "300新竹市香山區西濱公路5號",
     "hours": "",
     "phone": "",
@@ -816,13 +1106,20 @@
     "photoSource": "https://hsinchuemap.tw/admin/storage/projects/3/hccg/hccg-attraction-manage/items/01M8QRJWX3CSBSYJ9VH0SKJSER.webp",
     "website": "https://www.hsinchusightseeingbus.com.tw/roadmap-b/xiangshan-line.html",
     "width": 1280,
-    "height": 960
+    "height": 960,
+    "history": "豎琴橋橫跨台61線，白色弧形橋體與排列整齊的斜張鋼纜是辨識重點。",
+    "observation": "在開放的人行區遠看整體弧線，再換角度觀察鋼纜拉出來的層次。",
+    "faqQuestion": "遇到橋面管制，哪裡看得到橋？",
+    "faqAnswer": "留在開放岸側或橋外人行區，從安全位置拍橋身全景，以市府與現場公告安排是否上橋。",
+    "gallery": [],
+    "management": "市府工務處辦理橋梁查修與改善。橋面通行依市府與現場開放公告。",
+    "managementSource": "https://www.cna.com.tw/postwrite/chi/408321"
   },
   {
     "slug": "nangang-birdwatching-area",
     "name": "南港賞鳥區",
     "group": "香山海岸",
-    "operator": "",
+    "operator": "新竹市政府",
     "fee": "",
     "lead": "南港賞鳥區的水域適合放慢腳步，先從賞鳥牆看水面，再轉到公開平台觀察岸邊。秋冬可多留意在水面休息或覓食的雁鴨類。",
     "route": "導航到南港街52號，從公開步道走到賞鳥牆或平台。搭觀光巴士可先查南港賞鳥公園站的服務日期。",
@@ -837,13 +1134,20 @@
     "photoSource": "https://hsinchuemap.tw/admin/storage/projects/3/hccg/hccg-attraction-manage/items/01M8DGSSQB5K4PZYKW669TMC86.webp",
     "website": "https://ssw.hccg.gov.tw/viewpoint/3",
     "width": 1280,
-    "height": 960
+    "height": 960,
+    "history": "南港賞鳥區的水域屬沿海生態系，賞鳥牆和觀景平台讓遊客有固定的觀察位置。",
+    "observation": "先用肉眼掃水面，再用望遠鏡看成群停留的鳥與靠岸覓食的個體，避免沿岸追近。",
+    "faqQuestion": "想看秋冬水鳥帶什麼？",
+    "faqAnswer": "望遠鏡和防風外套比靠近鳥群實用；想記錄鳥況，可在賞鳥牆後拍攝。",
+    "gallery": [],
+    "management": "新竹市政府在南港賞鳥區設置賞鳥牆和平台，沿開放動線可觀察水鳥。",
+    "managementSource": "https://ssw.hccg.gov.tw/viewpoint/3"
   },
   {
     "slug": "fengqing-coast",
     "name": "風情海岸",
     "group": "香山海岸",
-    "operator": "",
+    "operator": "新竹市政府",
     "fee": "",
     "lead": "風情海岸是一段可從岸上看潮間帶的濱海遊憩區。沿美山聯絡道抵達後，可以把騎車和看海分開，先停好車，再找不擋路的位置看水線。",
     "route": "由美山聯絡道接十七公里海岸沿線。從賞蟹步道轉過來，可把這裡當作看海休息點，再決定要不要向南前往海山漁港。",
@@ -858,13 +1162,20 @@
     "photoSource": "https://hsinchuemap.tw/admin/storage/projects/3/hccg/hccg-attraction-manage/items/01M8QNGCHVXDKGC1MEHVAJY7GF.webp",
     "website": "",
     "width": 1280,
-    "height": 960
+    "height": 960,
+    "history": "風情海岸是十七公里海岸線上的濱海遊憩段，可從公開岸側看潮間帶地形。",
+    "observation": "對照潮溝、水線與岸側動線，退潮時泥灘上的水流紋理更容易辨認。",
+    "faqQuestion": "從賞蟹步道出來還能怎麼走？",
+    "faqAnswer": "可到美山聯絡道接風情海岸，留在公開岸側短停；還有時間再往海山漁港。",
+    "gallery": [],
+    "management": "新竹市政府維護十七公里海岸沿線公共遊憩設施，風情海岸可從開放岸側步道看海。",
+    "managementSource": "https://pipe.hccg.gov.tw/Home/ContentPage?ID=1145&MID=4"
   },
   {
     "slug": "gangnan-canal-park",
     "name": "港南運河公園",
     "group": "香山海岸",
-    "operator": "",
+    "operator": "新竹市政府",
     "fee": "",
     "lead": "公園沿運河鋪開，主要看點是筆直的水道、岸邊步道與草地。和開闊的海岸景點相比，這裡適合從近處觀察水面與橋梁。",
     "route": "由海埔路進公園，選一側沿水岸散步，到公開橋頭看另一側的景觀，再沿原路折返。",
@@ -879,13 +1190,20 @@
     "photoSource": "https://hsinchuemap.tw/admin/storage/projects/3/hccg/hccg-attraction-manage/items/01M8QY5G8MXYYBEJV7E42MJHTH.webp",
     "website": "",
     "width": 1280,
-    "height": 960
+    "height": 960,
+    "history": "港南運河保留狹長水道，岸側整建後可沿公開步道觀察水岸。",
+    "observation": "走到開放橋頭，看兩側綠地、直線水道與橋梁的相對位置，再沿一側折返。",
+    "faqQuestion": "適合和港區排在同一天嗎？",
+    "faqAnswer": "可把這裡排成港區前後的短步行，想看潮間帶則另外選風情海岸或賞蟹步道。",
+    "gallery": [],
+    "management": "港南運河沿岸公共遊憩空間由市府維護，運河水質淨化場址維護由工務處負責。",
+    "managementSource": "https://water.moenv.gov.tw/PureStream/zh-TW/SiteIntro.aspx?id=CEEA6928-7D5A-4258-B281-07F74BD24045"
   },
   {
     "slug": "qingqing-grassland",
     "name": "青青草原",
     "group": "香山海岸",
-    "operator": "",
+    "operator": "新竹市政府",
     "fee": "",
     "lead": "青青草原保留香山丘陵的草坡和林相。親子可先到磨石子滑梯，想散步則把草地、涼亭與林蔭步道排成短路線。",
     "route": "從草原路進園，依入口圖選遊戲區或草地散步。若同一天還要賞蟹，先排濕地的開放時段，再把草原放在前後。",
@@ -900,7 +1218,14 @@
     "photoSource": "https://hsinchuemap.tw/admin/storage/projects/3/hccg/hccg-attraction-manage/items/01M8T5R39DYS1FMAHM88W0BNW0.webp",
     "website": "https://kids.hccg.gov.tw/resources-detail.php?id=JCU5MCMh",
     "width": 1280,
-    "height": 960
+    "height": 960,
+    "history": "昔日牧草地與丘陵林相保留至今，遊園路線連接草坡、生態池與遊戲區。",
+    "observation": "選開放步道由低處向草坡走，觀察地勢與磨石子滑梯如何順著坡面配置。",
+    "faqQuestion": "不玩滑梯怎麼逛？",
+    "faqAnswer": "走草地與林蔭段，挑一處涼亭休息折返。晴天中午可把遊戲區留到較涼時段。",
+    "gallery": [],
+    "management": "市府維護草原的公共遊憩設施，步道、草坡和溜滑梯依現場公告使用。",
+    "managementSource": "https://pipe.hccg.gov.tw/Home/ContentPage?ID=1145&MID=4"
   },
   {
     "slug": "spring-pool-glass-factory",
@@ -921,6 +1246,13 @@
     "photoSource": "https://hsinchuemap.tw/admin/storage/projects/3/hccg/hccg-attraction-manage/items/01M8QNY986AJTS3TMZ95V016XJ.webp",
     "website": "https://springpoolglass.com/",
     "width": 1280,
-    "height": 960
+    "height": 960,
+    "history": "春池觀光玻璃工廠把回收處理與玻璃再製的產業知識納入參觀。",
+    "observation": "先比較分色原料，再看回收玻璃被製成建材或工藝品之後，顏色與質地如何改變。",
+    "faqQuestion": "它和玻璃工藝博物館適合一起排嗎？",
+    "faqAnswer": "可先預約觀光工廠看材料與製程，再選玻工館開館的日期看作品與館舍。",
+    "gallery": [],
+    "management": "管理或營運單位為春池玻璃。",
+    "managementSource": ""
   }
 ]
